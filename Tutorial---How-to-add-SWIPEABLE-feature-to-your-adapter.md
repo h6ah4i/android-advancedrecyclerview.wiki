@@ -27,6 +27,7 @@ class MyAdapter extends RecyclerView.Adapter<MyAdapter.MyViewHolder>
 
     @Override
     public int onGetSwipeReactionType(MyViewHolder holder, int position, int x, int y) {
+        // TODO implement here later
         return Swipeable.REACTION_CAN_NOT_SWIPE_ANY;
     }
 
