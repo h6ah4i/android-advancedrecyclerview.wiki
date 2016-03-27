@@ -315,4 +315,4 @@ void onCreate() {
 
 ## 8. Custom more and details of the implementation
 
-Please refer to [the example app implementation](https://github.com/h6ah4i/android-advancedrecyclerview/tree/master/example/src/main/java/com/h6ah4i/android/example/advrecyclerview/demo_s).
+Please refer to [the example app implementation](https://github.com/h6ah4i/android-advancedrecyclerview/tree/master/example/src/main/java/com/h6ah4i/android/example/advrecyclerview/demo_s_basic).
